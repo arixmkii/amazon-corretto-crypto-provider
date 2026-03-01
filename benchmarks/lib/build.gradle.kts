@@ -6,9 +6,9 @@ val nativeContextReleaseStrategy: String by project
 
 plugins {
     `java-library`
-    id("me.champeau.jmh") version "0.7.1"
-    id("io.morethan.jmhreport") version "0.9.0"
-    id("com.google.osdetector") version "1.7.0"
+    id("me.champeau.jmh") version "0.7.3"
+    id("io.morethan.jmhreport") version "0.9.6"
+    id("com.google.osdetector") version "1.7.3"
 }
 
 repositories {
@@ -16,8 +16,8 @@ repositories {
 }
 
 dependencies {
-    jmh("org.projectlombok:lombok:1.18.28")
-    jmh("org.bouncycastle:bcprov-jdk18on:1.79")
+    jmh("org.projectlombok:lombok:1.18.42")
+    jmh("org.bouncycastle:bcprov-jdk18on:1.83")
 
     val accpArtifactId =
     if (project.hasProperty("fips"))
